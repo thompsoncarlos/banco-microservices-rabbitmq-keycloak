@@ -1,9 +1,8 @@
-# Microservices com Spring Boot, Spring Cloud Eureka, Mensageria com RabbitMQ e Docker
+# Emissão de Cartões Bancários: Microservices, Mensageria e Conteiner: 
 
 Este projeto faz parte do curso Domine Microservicos e Mensageria com Spring Cloud e Docker, atualizado para Spring Boot 3 e JDK 21 LTS, focado em microservices com Java, Spring Cloud e Docker.
 
-Curso:
-https://www.udemy.com/share/106DbA3@_oNRC0QZz7A2DGMpIup1LAjR68MRx4FkBPJomCwUtVIkxCzPZbtPAEcarliQdM0p/
+<img src="./img/spring_eurekaserver.png" width="500px" height="300px">
 
 ## Tópicos
 
@@ -20,6 +19,7 @@ https://www.udemy.com/share/106DbA3@_oNRC0QZz7A2DGMpIup1LAjR68MRx4FkBPJomCwUtVIk
 
 ## Links Úteis
 
+- [Curso Udemy: Domine Microservicos e Mensageria com Spring Cloud e Docker](https://www.udemy.com/share/106DbA3@_oNRC0QZz7A2DGMpIup1LAjR68MRx4FkBPJomCwUtVIkxCzPZbtPAEcarliQdM0p/)
 - [Discovery Server Eureka](https://cloud.spring.io/spring-cloud-netflix/multi/multi_spring-cloud-eureka-server.html)
 - [Spring Initializer](https://start.spring.io/)
 - [Spring Cloud Gateway](https://spring.io/projects/spring-cloud-gateway)
