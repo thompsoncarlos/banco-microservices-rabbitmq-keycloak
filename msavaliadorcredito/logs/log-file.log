@@ -1,0 +1,11 @@
+2025-08-02 14:55:10.980  INFO 2372 --- [main] i.g.t.m.MsclientesApplicationTests       : Starting MsclientesApplicationTests using Java 11.0.15 on ThompsonPC with PID 2372 (started by pc in C:\repository\udemy\cursodsouza-microservice\thompson-microservice\thompson-microservice\msavaliadorcredito)
+2025-08-02 14:55:11.141  INFO 2372 --- [main] i.g.t.m.MsclientesApplicationTests       : No active profile set, falling back to 1 default profile: "default"
+2025-08-02 14:55:17.750  INFO 2372 --- [main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=f703e0a9-5b95-3413-a404-9fec5fce89b9
+2025-08-02 14:55:20.815  INFO 2372 --- [main] o.s.c.openfeign.FeignClientFactoryBean   : For 'msclientes' URL not provided. Will try picking an instance via load-balancing.
+2025-08-02 14:55:21.427  INFO 2372 --- [main] o.s.c.openfeign.FeignClientFactoryBean   : For 'mscartoes' URL not provided. Will try picking an instance via load-balancing.
+2025-08-02 14:55:37.270  INFO 2372 --- [main] DiscoveryClientOptionalArgsConfiguration : Eureka HTTP Client uses RestTemplate.
+2025-08-02 14:55:37.530  WARN 2372 --- [main] iguration$LoadBalancerCaffeineWarnLogger : Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2025-08-02 14:55:37.565  INFO 2372 --- [main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 17 endpoint(s) beneath base path '/actuator'
+2025-08-02 14:55:37.755  INFO 2372 --- [main] i.g.t.m.MsclientesApplicationTests       : Started MsclientesApplicationTests in 29.06 seconds (JVM running for 31.944)
+2025-08-02 14:55:39.260  INFO 2372 --- [SpringApplicationShutdownHook] o.s.c.n.eureka.InstanceInfoFactory       : Setting initial instance status as: STARTING
+2025-08-02 14:55:39.266  INFO 2372 --- [SpringApplicationShutdownHook] o.s.c.n.e.s.EurekaServiceRegistry        : Unregistering application MSAVALIADORCREDITO with eureka with status DOWN
